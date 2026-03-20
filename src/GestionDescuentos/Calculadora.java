@@ -10,6 +10,6 @@ package GestionDescuentos;
  */
 public class Calculadora {
     public float descuento(float precio){
-        return precio*50/100;
+        return precio*20/100;
     }
 }
